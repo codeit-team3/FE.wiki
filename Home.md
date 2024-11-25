@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<h2>👥 Team Mates</h2>
+<h2>🧑‍🤝‍🧑 Members</h2>
 
 <table>
   <tr>
