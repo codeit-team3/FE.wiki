@@ -1,4 +1,4 @@
-# [Home](https://github.com/Mt-NextJs/linkle/wiki/)
+# [Home](https://github.com/codeit-team3/FE/wiki)
 
 # Ground Rule
 
