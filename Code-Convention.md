@@ -2,24 +2,49 @@
 
 # Code Style Guide
 
-- 변수 선언 시 `const`를 기본값으로 합니다, `let`은 재할당이 필요한 경우에만 사용합니다.
-- 주석은 설명하고자 하는 대상의 위에 쓰되, 간략하게 작성합니다.
-- img 태그에 alt를 한글로 필수적으로 작성합니다.
-- 최대한 약어 사용을 지양하고 명시적으로 작성합니다. (ex. `submitBtn`(X), `submitButton`(O))
-- 함수 선언 시 표현식으로 사용하며, callBack 함수의 경우에는 화살표 함수를 사용합니다.
-- 컴포넌트는 export default로, 다른 요소는 export로 내보냅니다.
-- 문자열을 처리할 때는 쌍따옴표를 사용하도록 합니다.
-- 문장이 종료될 때는 세미콜론을 붙여줍니다.
+- const를 기본으로 사용하고, 재할당이 필요한 경우에만 let을 사용합니다.
+- 주석은 대상의 위에 간략하게 작성합니다.
+- img 태그의 alt는 필수적으로 작성합니다.
+- 약어 사용을 지양하고 명확한 이름을 사용합니다. (ex. submitButton)
+- 함수는 표현식으로 선언하고, 콜백 함수는 화살표 함수를 사용합니다.
+- 컴포넌트는 export default, 그 외는 export로 내보냅니다.
+- 문자열은 쌍따옴표를 사용하며, 문장 끝에는 세미콜론을 붙입니다.
 
 ## Naming Guide
 
-- Component 파일명은 kebab case를 사용합니다. (ex. `kebab-case-naming-convention.jsx`)
-- Non-Component 파일명은 camelCase를 사용합니다. (ex. `cookieHelper.js`, `fetchApi.js`)
-- 속성명은 camelCase를 사용합니다. (ex. `className`, `onClick`)
-- 변수명은 camelCase를 사용합니다.
-- 상수의 경우, 영문 대문자와 snake_case를 사용합니다. (ex. `const NAME_ROLE`)
-- 이름을 통해 쓰임새를 알 수 있도록 합니다. (20자 미만, 직관적이게)
-- 함수 이름은 동사+명사 구조로 네이밍합니다.
-- boolean 타입의 경우, is 또는 has 접두사를 사용합니다. (ex. `isCustomer`, `hasProduct`)
-- 범용적인 대문자 약어 (ex. URL, HTML)등은 대문자 그대로 사용합니다.
-- 배열의 이름은 복수형으로 만듭니다.
+- 파일명: 컴포넌트는 kebab-case (kebab-case-file.jsx), 그 외는 camelCase (cookieHelper.js).
+- 변수명 및 속성명: camelCase 사용.
+- 상수: 대문자와 snake_case (NAME_ROLE).
+- 함수 이름: 동사+명사 구조 (getUserData).
+- Boolean 변수: is 또는 has 접두사 사용 (isCustomer, hasProduct).
+- 배열 이름: 복수형으로 명명.
+
+## Accessibility Guide
+
+- ARIA Attributes: 필요한 경우에만 사용하며 컴포넌트의 목적을 명확히 설명합니다.
+- Semantic HTML Tags: `<header>, <footer>, <main>, <section>` 등 시맨틱 태그를 사용해 구조를 명확히 표현합니다.
+
+## Pn/Dn Rules
+
+### Pn Rule (리뷰 코멘트 중요도 표시)
+
+사용 목적: 리뷰 코멘트의 중요도를 Pn 태그로 표시하여 피드백의 우선순위를 명확히 전달합니다.
+
+- P1: 반드시 반영해야 하는 사항 (ex: 보안 문제, 명백한 버그)
+- P2: 적극적으로 고려해야 하는 사항 (ex: 기능적으로 개선이 필요한 부분)
+- P3: 웬만하면 반영하는 것이 좋은 사항 (ex: 가독성을 높이는 리팩토링)
+- P4: 반영해도 좋고 넘어가도 좋은 사항 (ex: 스타일 관련 개인적인 의견)
+- P5: 사소한 의견 (ex: 미미한 코드 스타일 변경)
+  Pn 룰을 사용하면 리뷰어는 피드백의 중요도를 명확히 전달할 수 있고, 리뷰 요청자는 수정의 우선순위를 쉽게 판단할 수 있습니다.
+
+### Dn Rule (리뷰 요청 긴급도 표시)
+
+사용 목적: PR이 머지되어야 하는 일정을 D-n 태그로 표시하여, 리뷰어가 우선순위를 판단할 수 있도록 합니다.
+
+- D-0 (ASAP): 긴급한 수정사항으로 즉시 리뷰가 필요합니다. (ex: 배포 전 발견된 중요한 이슈)
+- D-N (Within N days): N일 이내에 리뷰가 필요합니다. 일반적으로 D-2 태그를 많이 사용합니다. (ex: 스프린트 내에 반드시 포함되어야 하는 기능)
+- D-5: 여유로운 일정 내에 처리 가능한 PR.
+
+Dn 룰을 통해 리뷰어는 자신의 업무 일정에 맞춰 리뷰 우선순위를 효율적으로 조정할 수 있습니다.
+
+Pn/Dn 규칙은 코드 리뷰의 효율성을 높이고, 커뮤니케이션 비용을 줄이는 데 기여합니다.
