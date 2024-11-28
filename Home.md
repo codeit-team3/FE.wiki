@@ -1,7 +1,7 @@
 <div align="center">
 <!-- <img src="" alt="Project Image" width="100%"/> -->
-<!-- <h1> Welcome to the 팀명 Wiki! </h1> -->
-<!-- <h2>Collaboration and Documentation hub for the project '팀명'</h2> -->
+<h1> Welcome to the Booko! </h1>
+<h2>Collaboration and Documentation hub for the project 'Booko'</h2>
 
 <!-- <p>프로젝트 한 줄 설명</p > -->
 </div>

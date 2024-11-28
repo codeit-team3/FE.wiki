@@ -6,18 +6,18 @@
 - 주석은 대상의 위에 간략하게 작성합니다.
 - img 태그의 alt는 필수적으로 작성합니다.
 - 약어 사용을 지양하고 명확한 이름을 사용합니다. (ex. submitButton)
-- 함수는 표현식으로 선언하고, 콜백 함수는 화살표 함수를 사용합니다.
-- 컴포넌트는 export default, 그 외는 export로 내보냅니다.
+- 컴포넌트는 함수 선언식으로, 나머지 함수는 함수 표현식을 사용합니다.
 - 문자열은 쌍따옴표를 사용하며, 문장 끝에는 세미콜론을 붙입니다.
 
 ## Naming Guide
 
-- 파일명: 컴포넌트는 kebab-case (kebab-case-file.jsx), 그 외는 camelCase (cookieHelper.js).
-- 변수명 및 속성명: camelCase 사용.
-- 상수: 대문자와 snake_case (NAME_ROLE).
-- 함수 이름: 동사+명사 구조 (getUserData).
-- Boolean 변수: is 또는 has 접두사 사용 (isCustomer, hasProduct).
-- 배열 이름: 복수형으로 명명.
+- 폴더명: kebab-case 사용 (ex. component-folder).
+- 파일명: 컴포넌트는 PascalCase (ex. MyComponent.jsx), 그 외는 camelCase (ex. useCustomHook.js).
+- 변수명 및 속성명: camelCase 사용(ex. userName).
+- 상수: 대문자와 snake_case (ex. NAME_ROLE).
+- 함수 이름: 동사+명사 구조 사용 (ex. getUserData).
+- Boolean 변수: is 또는 has 접두사 사용 (ex. isCustomer, hasProduct).
+- 배열 이름: 복수형으로 명명 (ex. userList).
 
 ## Accessibility Guide
 
@@ -34,7 +34,7 @@
 - P2: 적극적으로 고려해야 하는 사항 (ex: 기능적으로 개선이 필요한 부분)
 - P3: 웬만하면 반영하는 것이 좋은 사항 (ex: 가독성을 높이는 리팩토링)
 - P4: 반영해도 좋고 넘어가도 좋은 사항 (ex: 스타일 관련 개인적인 의견)
-- P5: 사소한 의견 (ex: 미미한 코드 스타일 변경)
+- P5: 사소한 의견 (ex: 미미한 코드 스타일 변경) <br />
   Pn 룰을 사용하면 리뷰어는 피드백의 중요도를 명확히 전달할 수 있고, 리뷰 요청자는 수정의 우선순위를 쉽게 판단할 수 있습니다.
 
 ### Dn Rule (리뷰 요청 긴급도 표시)
