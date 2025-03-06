@@ -1,10 +1,11 @@
 # Branch strategy
 
-GitHub Flow 기반 브랜치 전략
+Git Flow 기반 브랜치 전략
 
-## 1. GitHub Flow란?
+## 1. Git Flow란?
 
-GitHub Flow는 깃(Git)을 이용한 간단하고 효율적인 브랜치 관리 모델로, 다음과 같은 흐름을 따릅니다:
+Git Flow는 `develop`, `feature/*`, `hotfix/*` 등의 여러 브랜치를 활용하여 안정적인 배포 및 협업을 지원하는 브랜치 관리 모델입니다.
+이 전략은 긴 개발 주기에 적합하며, 주요 브랜치 관리 방식은 다음과 같습니다.
 
 1. main 브랜치는 언제나 배포 가능한 상태를 유지합니다.
 2. 새로운 작업은 반드시 feature 브랜치에서 시작합니다.
