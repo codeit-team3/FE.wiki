@@ -8,10 +8,12 @@
 - [Commit Convention](https://github.com/codeit-team3/FE/wiki/Commit-convention)
 - [Code Convention](https://github.com/codeit-team3/FE/wiki/Code-Convention)
 
-<!-- # Template
+# Template
 
-- [Issue template](https://github.com/Mt-NextJs/linkle/wiki/Issue-template)
-- [Pull Request template](https://github.com/Mt-NextJs/linkle/wiki/PR-template)
+- [Issue template](https://github.com/codeit-team3/FE/wiki/Issue-template)
+- [Pull Request template](https://github.com/codeit-team3/FE/wiki/PR-template)
+
+<!--
 - [Daily Scrum](https://github.com/Mt-NextJs/linkle/wiki/Daily-Scrum)
 - [Weekly Sprint](https://github.com/Mt-NextJs/linkle/wiki/Weekly-Sprint)
 

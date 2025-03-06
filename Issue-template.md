@@ -4,7 +4,7 @@
 
 - 테스트 케이스 작성 및 실행 결과 기록 템플릿
 
-```
+```tsx
 name: '✅ TEST'
 description: '테스트 케이스 작성 템플릿'
 title: '✅ [Test] 제목'
@@ -53,7 +53,7 @@ body:
 
 - 작업 사항 기록 템플릿
 
-```
+```tsx
 name: '✨ Feature'
 description: '새로운 기능 추가 템플릿'
 title: '✨ [Feature] 제목'
@@ -83,7 +83,7 @@ body:
 
 - 코드 리팩토링 기록 템플릿
 
-```
+```tsx
 name: '♻️ REFACTOR'
 description: '코드 리팩토링 기록 템플릿'
 title: '♻️ [Refactor] #관련 작업 이슈 번호'
@@ -130,7 +130,7 @@ body:
 
 - 버그 발생/해결 템플릿
 
-```
+```tsx
 name: '🐛 BUG'
 description: '버글 발생/해결 템플릿'
 title: '🐛 [Bug] 제목'
